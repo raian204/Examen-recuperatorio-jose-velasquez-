@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+.contenedor{
+    width:95%;
+    max-width:1200px;
+    margin:40px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+}
+
+.formulario{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.formulario h2{
+    grid-column:1/3;
+    color:#444;
+}
+
+.formulario input,
+.formulario select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:15px;
+}
+
+.formulario button{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    background:#1976d2;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.formulario button:hover{
+    background:#125ea7;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.tabla th{
+    background:#1976d2;
+    color:white;
+    padding:12px;
+}
+
+.tabla td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+.tabla tr:nth-child(even){
+    background:#f5f5f5;
+}
+
+.btnEditar{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-right:8px;
+}
+
+.btnEditar:hover{
+    background:#1d7d34;
+}
+
+.btnEliminar{
+    background:#dc3545;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btnEliminar:hover{
+    background:#b52a37;
+}
+
+@media(max-width:768px){
+
+    .formulario{
+        grid-template-columns:1fr;
+    }
+
+    .formulario h2{
+        grid-column:1;
+    }
+
+    .tabla{
+        font-size:13px;
+    }
+
+}

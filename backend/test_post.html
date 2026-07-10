@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>POST Usuarios</title>
+</head>
+<body>
+
+<button onclick="guardar()">Registrar Usuario</button>
+
+<script>
+
+function guardar(){
+
+fetch("http://192.168.0.106:8080/api/usuarios",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+
+rol_id:1,
+nombre:"Carlos",
+apePaterno:"Perez",
+apeMaterno:"Lopez",
+user:"carlos",
+password:"123456",
+estado:"Activo"
+
+})
+
+})
+
+.then(r=>r.json())
+
+.then(d=>{
+
+console.log(d);
+
+alert(d.mensaje);
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
