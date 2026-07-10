@@ -1,0 +1,116 @@
+# Examen Final - Desarrollo Web
+
+## Descripción
+
+Sistema CRUD de usuarios desarrollado con PHP 8.2, React + Vite, MariaDB y Docker Compose. El sistema permite registrar, listar, editar y eliminar usuarios, consumiendo una API REST desarrollada en PHP.
+
+## Tecnologías utilizadas
+
+* Ubuntu Server 24.04
+* Docker
+* Docker Compose
+* PHP 8.2 + Apache
+* MariaDB 11
+* React + Vite
+* JavaScript
+* HTML
+* CSS
+* Git
+
+## Estructura del proyecto
+
+```text
+ExamenFinal/
+│
+├── backend/
+├── frontend/
+├── database/
+├── bash/
+├── backups/
+├── docker-compose.yml
+├── README.md
+└── .gitignore
+```
+
+## Ejecución del proyecto
+
+Levantar los contenedores:
+
+```bash
+docker compose up -d
+```
+
+Verificar contenedores:
+
+```bash
+docker ps
+```
+
+## API
+
+### Obtener roles
+
+GET
+
+```
+/api/roles
+```
+
+### Obtener usuarios
+
+GET
+
+```
+/api/usuarios
+```
+
+### Registrar usuario
+
+POST
+
+```
+/api/usuarios
+```
+
+### Actualizar usuario
+
+PUT
+
+```
+/api/usuarios?id=ID
+```
+
+### Eliminar usuario
+
+DELETE
+
+```
+/api/usuarios?id=ID
+```
+
+## Scripts Bash
+
+### Backup
+
+```bash
+./bash/backup.sh
+```
+
+### Restore
+
+```bash
+./bash/restore.sh
+```
+
+## Capturas
+
+* Pantalla principal del sistema.
+* Registro de usuarios.
+* Edición de usuarios.
+* Eliminación de usuarios.
+* Contenedores Docker.
+* Base de datos en MariaDB.
+
+## Autor
+
+Jose Brayan Velasquez Torres
